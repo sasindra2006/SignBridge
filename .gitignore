@@ -1,0 +1,49 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+.venv-release/
+.venv-1/
+venv/
+env/
+ENV/
+signbridge-inference-env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Dataset and generated files
+data/*
+!data/README.md
+build/
+dist/
+*.egg-info/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
